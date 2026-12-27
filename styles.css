@@ -33,6 +33,7 @@ main a:not(.project-row):hover,.site-footer a:hover{text-decoration-color:var(--
 .site-footer{display:flex;justify-content:space-between;gap:16px;padding-top:40px;padding-bottom:56px;color:var(--muted);font-size:13px}
 .site-footer a{color:var(--muted);text-decoration:none}
 .site-footer a:hover{color:var(--ink)}
+.site-footer a.quiet,.site-footer a.quiet:hover{color:inherit;text-decoration:none}
 
 /* Home */
 .intro{padding-top:96px;padding-bottom:64px}
@@ -174,3 +175,5 @@ input[type=range]{accent-color:var(--ink);max-width:100%}
   .site-footer{flex-direction:column;gap:4px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+.note{padding-bottom:24px}
+.note p{color:var(--ink)}
